@@ -1,0 +1,13 @@
+Pulso - avisos de terceros
+
+ear.bin: red neuronal entrenada para este plugin. Sus datos de entrenamiento incluyen:
+- MDB Drums (C. Southall, C. Wu, A. Lerch, J. Hockman, ISMIR 2017), CC BY-NC-SA 4.0.
+  https://github.com/CarlSouthall/MDBDrums  https://creativecommons.org/licenses/by-nc-sa/4.0/
+- Dirt-Samples (TidalCycles), golpes sueltos usados para generar ejemplos. https://github.com/tidalcycles/Dirt-Samples
+- Grabaciones de voz e instrumentales de librosa/data. https://github.com/librosa/data
+Por la licencia de MDB Drums, usa y comparte ear.bin solo sin fines comerciales, con esta atribucion y la misma licencia.
+
+deep.bin: pesos convertidos y cuantizados del modelo Frame_RNN de ADTOF.
+- ADTOF (M. Zehren, M. Alunno, P. Bientinesi, ISMIR 2021 y Signals 2023), CC BY-NC-SA 4.0. https://github.com/MZehren/ADTOF
+- Conversion de los pesos: ADTOF-pytorch (xavriley). https://github.com/xavriley/ADTOF-pytorch
+Cambios: normalizacion integrada en las convoluciones, enteros de 16 bits y lectura por bloques. Se comparte con la misma licencia, sin fines comerciales.

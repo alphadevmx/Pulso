@@ -1,0 +1,12 @@
+{
+  "formatVersion": 2,
+  "apiVersion": 2,
+  "id": "studio.alpha.pulso",
+  "name": "Pulso",
+  "author": "ɑlphɑ",
+  "versionName": "1.0",
+  "versionCode": 5,
+  "entryClass": "studio.alpha.pulso.PulsoPlugin",
+  "minAndroidApi": 33,
+  "description": "El fondo del reproductor reacciona a la música con luces de los colores de la portada. Dos redes neuronales que funcionan en el teléfono distinguen bombo, caja y hi-hat dentro de la mezcla, con cuatro métodos de detección a elegir; sin batería, toda la pantalla respira con el tempo. Tres esquemas con tamaño y difuminado a tu gusto, y ajustes con el estilo de AM++ en 13 idiomas. Requiere Android 13. No usa el micrófono, no se conecta a internet ni modifica el audio."
+}

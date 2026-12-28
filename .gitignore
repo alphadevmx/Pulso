@@ -1,0 +1,9 @@
+build/
+lib/
+datos/
+*.npz
+*.f32
+*.u8
+__pycache__/
+.DS_Store
+.idea/
